@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  background: #050505;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.neon-banner {
+  text-align: center;
+  padding: 50px;
+}
+
+h1 {
+  font-size: 5rem;
+  color: #bc13fe; /* Roxo Neon */
+  text-shadow: 0 0 20px #bc13fe;
+  margin-bottom: 10px;
+}
+
+h1 span {
+  color: #fff01f; /* Amarelo Neon */
+  text-shadow: 0 0 20px #fff01f;
+}
+
+p {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  background: #fff01f;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #fff01f;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px #fff01f;
+}
